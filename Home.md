@@ -11,4 +11,15 @@
 我和雨莲几易其稿，前后写了四个故事。在12月30号最终确定了这个真实的故事，用青头君诙谐的第一人称，讲述了游子和家乡无法割舍的情意。
 
 青头菌是大山给云南人民的馈赠；曲靖到北京这段高铁之旅，是妈妈给孩子的关爱。
+
 ---
+
+![](https://github.com/xianwuchang/APcourier/blob/master/%E5%B8%AE%E4%BD%A0%E5%B8%A6%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-01-03%20%E4%B8%8B%E5%8D%885.42.09.png?raw=true)
+![](https://github.com/xianwuchang/APcourier/blob/master/%E5%B8%AE%E4%BD%A0%E5%B8%A6%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-01-03%20%E4%B8%8B%E5%8D%885.42.59.png?raw=true)
+![](https://github.com/xianwuchang/APcourier/blob/master/%E5%B8%AE%E4%BD%A0%E5%B8%A6%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-01-03%20%E4%B8%8B%E5%8D%885.43.57.png?raw=true)
+
+![](https://github.com/xianwuchang/APcourier/blob/master/%E5%B8%AE%E4%BD%A0%E5%B8%A6%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-01-03%20%E4%B8%8B%E5%8D%885.44.28.png?raw=true)
+
+![](https://github.com/xianwuchang/APcourier/blob/master/%E5%B8%AE%E4%BD%A0%E5%B8%A6%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-01-03%20%E4%B8%8B%E5%8D%885.45.17.png?raw=true)
+
+![](https://github.com/xianwuchang/APcourier/blob/master/%E5%B8%AE%E4%BD%A0%E5%B8%A6%E5%9B%BE%E7%89%87/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202018-01-03%20%E4%B8%8B%E5%8D%885.46.22.png?raw=true)
